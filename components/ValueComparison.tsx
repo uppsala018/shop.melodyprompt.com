@@ -11,7 +11,7 @@ export function ValueComparison() {
         <p className="text-center text-white/60 font-serif mb-10 max-w-xl mx-auto">
           One studio-ready prompt — built on the GMIV framework, tested in Suno
           and Udio — runs about <strong className="text-accent">2.5¢</strong> when
-          you buy a book at the closing offer price.
+          you buy a book at $4.99.
         </p>
 
         <div className="overflow-x-auto rounded-2xl border border-white/[0.08]">
@@ -35,7 +35,7 @@ export function ValueComparison() {
             <tbody className="font-serif divide-y divide-white/[0.05]">
               <tr className="bg-accent/10">
                 <td className="px-4 py-3 text-white font-bold">
-                  MelodyPrompt book (closing offer)
+                  MelodyPrompt book
                 </td>
                 <td className="px-4 py-3 text-right text-accent font-bold">
                   $4.99
